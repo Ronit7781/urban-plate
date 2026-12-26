@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+body {
+  @apply bg-cream text-ink font-sans antialiased;
+  overflow-x: clip;
+}
+h1,
+h2,
+h3 {
+  @apply font-serif tracking-tight;
+}
+:focus-visible {
+  @apply outline outline-2 outline-offset-2 outline-clay;
+}
+@layer components {
+  .wrap {
+    @apply mx-auto max-w-6xl px-5;
+  }
+  .sec {
+    @apply wrap py-20 md:py-28;
+  }
+  .h2 {
+    @apply text-4xl md:text-6xl;
+  }
+  .btn {
+    @apply inline-flex min-h-11 items-center justify-center gap-2 bg-clay px-6 py-3 font-semibold text-white transition hover:bg-ink active:scale-95 disabled:opacity-50;
+  }
+  .field {
+    @apply w-full border-b border-ink/30 bg-transparent py-3;
+  }
+}
